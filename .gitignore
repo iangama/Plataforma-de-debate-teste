@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Builds
+dist/
+build/
+.out/
+.next/
+.vercel/
+
+# Docker
+*.log
+**/.DS_Store
+docker-data/
+
+# Env (mantém fora do Git)
+.env
+.env.*.local
+**/.env
+
+# Prisma (se usar sqlite local)
+prisma/dev.db
+prisma/*.db-journal
+
+# Web artifacts
+web/.vite
+web/dist
+
+# OS junk
+.DS_Store
+Thumbs.db
